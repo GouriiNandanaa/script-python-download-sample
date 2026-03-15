@@ -1,0 +1,10 @@
+install fastapi
+    its a backend framework 
+    to collect the req from the front end and to pass it to the backend
+
+install redis
+    install wsl
+    redis server installation 
+
+    its a ds to communicate with the scheduler
+    create a queue
