@@ -7,4 +7,8 @@ install redis
     redis server installation 
 
     its a ds to communicate with the scheduler
-    create a queue
+    create a queue 
+
+
+    pip install rq 
+    pip install requests

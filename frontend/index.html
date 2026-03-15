@@ -1,1 +1,23 @@
-`
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Downloader</title>
+  </head>
+  <body>
+    <h2>Downloader</h2>
+    <input id="url" placeholder="paste the url" type="text" />
+    <button onclick="download()">Download</button>
+    <script>
+      async function download() {
+        const url = document.getElementById("url").value;
+        await fetch("http://127.0.0.1:8000/download", {
+          method: "POST",
+          headers: { "content-Type": "application/json" },
+          body: JSON.stringify({ url }),
+        });
+      }
+    </script>
+  </body>
+</html>
